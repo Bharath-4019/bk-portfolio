@@ -1,20 +1,20 @@
 # 💜 BK | Personal Portfolio
 
-\<h1 align="center">Hey there! 👋 I'm Kalyan\</h1>
+<h1 align="center">Hey there! 👋 I'm Kalyan\</h1>
 
-\<h3 align="center">Computer Science Engineer | Full Stack Developer | Tech Enthusiast\</h3>
+<h3 align="center">Computer Science Engineer | Full Stack Developer | Tech Enthusiast\</h3>
 
-\<p align="center">
+<p align="center">
 &#x20; Welcome to my personal portfolio repository! 🚀
 &#x20; \<br>
 &#x20; A place where creativity meets technology and ideas turn into digital experiences.
-\</p>
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Portfolio-Purple-](https://img.shields.io/badge/Portfolio-Purple-) A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-&#x20; \<img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Status">
-&#x20; \<img src="[https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge&logo=css3](https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge\&logo=css3)" alt="Responsive">
-\</p>
+<p align="center">
+&#x20; <img src="[https://img.shields.io/badge/Portfolio-Purple-](https://img.shields.io/badge/Portfolio-Purple-) A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
+&#x20; <img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Status">
+&#x20; <img src="[https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge&logo=css3](https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge\&logo=css3)" alt="Responsive">
+</p>
 
 ---
 
@@ -62,7 +62,7 @@ It reflects my passion for software development, modern web technologies, and cr
 | GitHub       | Source code management          |
 | Vercel       | Deployment                      |
 
-\<p align="center">   \<img src="[https://skillicons.dev/icons?i=html,css,js,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)" alt="Technologies"> \</p>
+<p align="center">   <img src="[https://skillicons.dev/icons?i=html,css,js,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)" alt="Technologies"> </p>
 
 ---
 
@@ -153,8 +153,8 @@ Want to explore the portfolio on your local machine?
 
 I'm always interested in learning, collaborating, and exploring new opportunities.
 
-\<p align="center">   \<a href="[https://github.com/bharathkalyan005](https://github.com/bharathkalyan005)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \</a>   \<a href="mailto\:kspbharathkalyan\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">   \</a>   \<a href="YOUR_LINKEDIN_PROFILE_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   \</a> \</p>
+<p align="center">   <a href="[https://github.com/Bharath-4019](https://github.com/Bharath-4019)">     <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   </a>   <a href="mailto\:kspbharathkalyan\@gmail.com">     <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">   </a>   <a href="YOUR_LINKEDIN_PROFILE_URL">     <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   </a> </p>
 
 ---
 
-\<p align="center">   \<b>✨ Turning ideas into reality, one line of code at a time. ✨\</b>   \<br>\<br>   Designed & Developed with 💜 by \<b>Kalyan\</b>   \<br>   © 2026 BK Portfolio. All Rights Reserved. \</p>
+<p align="center">   <b>✨ Turning ideas into reality, one line of code at a time. ✨</b>   <br><br>   Designed & Developed with 💜 by <b>Kalyan</b>   <br>   © 2026 BK Portfolio. All Rights Reserved. </p>
