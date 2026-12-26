@@ -1,20 +1,16 @@
-# 💜 BK | Personal Portfolio
+# 💜 Personal Portfolio
 
-<h1 align="center">Hey there! 👋 I'm Kalyan\</h1>
+<h1 align="center">Hey there! 👋 I'm Bharath Kalyan</h1>
 
-<h3 align="center">Computer Science Engineer | Full Stack Developer | Tech Enthusiast\</h3>
+<h3 align="center">Computer Science Engineer | Full Stack Developer | Tech Enthusiast</h3>
 
 <p align="center">
 &#x20; Welcome to my personal portfolio repository! 🚀
-&#x20; \<br>
+&#x20; <br>
 &#x20; A place where creativity meets technology and ideas turn into digital experiences.
 </p>
 
-<p align="center">
-&#x20; <img src="[https://img.shields.io/badge/Portfolio-Purple-](https://img.shields.io/badge/Portfolio-Purple-) A855F7?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
-&#x20; <img src="[https://img.shields.io/badge/Status-Active-success?style=for-the-badge](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)" alt="Status">
-&#x20; <img src="[https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge&logo=css3](https://img.shields.io/badge/Responsive-Design-blue?style=for-the-badge\&logo=css3)" alt="Responsive">
-</p>
+
 
 ---
 
@@ -23,6 +19,16 @@
 My portfolio is a personal website built to showcase my technical skills, projects, professional experience, and learning journey as a Computer Science Engineering student.
 
 It reflects my passion for software development, modern web technologies, and creating meaningful digital solutions.
+
+---
+
+## 🌐 Live Demo
+
+🚀 **[PORTFOLIO](https://bk-portfolio-five.vercel.app/)**
+
+📂 **[View Source Code on GitHub](https://github.com/Bharath-4019/bk-portfolio)**
+
+---
 
 ### ✨ What You'll Find
 
@@ -62,7 +68,6 @@ It reflects my passion for software development, modern web technologies, and cr
 | GitHub       | Source code management          |
 | Vercel       | Deployment                      |
 
-<p align="center">   <img src="[https://skillicons.dev/icons?i=html,css,js,git,github,vscode](https://skillicons.dev/icons?i=html,css,js,git,github,vscode)" alt="Technologies"> </p>
 
 ---
 
@@ -123,13 +128,13 @@ Want to explore the portfolio on your local machine?
 1. Clone this repository:
 
    ```bash
-   git clone YOUR_GITHUB_REPOSITORY_URL
+   git clone https://github.com/Bharath-4019/bk-portfolio.git
    ```
 
 2. Navigate to the project directory:
 
    ```bash
-   cd BK-PORTFOLIO
+   cd bk-portfolio
    ```
 
 3. Open `index.html` in your browser.
@@ -153,8 +158,12 @@ Want to explore the portfolio on your local machine?
 
 I'm always interested in learning, collaborating, and exploring new opportunities.
 
-<p align="center">   <a href="[https://github.com/Bharath-4019](https://github.com/Bharath-4019)">     <img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   </a>   <a href="mailto\:kspbharathkalyan\@gmail.com">     <img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email">   </a>   <a href="YOUR_LINKEDIN_PROFILE_URL">     <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   </a> </p>
+- GitHub: [Bharath-4019](https://github.com/Bharath-4019)
+- LinkeIn: [BHARATH KALYAN P](https://www.linkedin.com/in/bharath-kalyan-p-7627aa293?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app)
+- Gmail: [Bharath Kalyan P](mailto\:kspbharathkalyan\@gmail.co)
+
+
 
 ---
 
-<p align="center">   <b>✨ Turning ideas into reality, one line of code at a time. ✨</b>   <br><br>   Designed & Developed with 💜 by <b>Kalyan</b>   <br>   © 2026 BK Portfolio. All Rights Reserved. </p>
+<p align="center">   <b>✨ Turning ideas into reality, one line of code at a time. ✨</b>   <br><br>   Designed & Developed with 💜 by <b>Bharath Kalyan</b>   <br>  </p>
